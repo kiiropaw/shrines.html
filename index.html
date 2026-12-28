@@ -41,6 +41,28 @@ container /*this is where your boxes will learn how to behave, this is your pare
  border:3px dashed #cfc767;
 }
 
+	.tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: green;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 100%;
+  left: 50%;
+  margin-left: -60px;
+  opacity: 0;
+  transition: opacity 2s;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
 </style> 
 </head>
 <body>
@@ -53,6 +75,8 @@ container /*this is where your boxes will learn how to behave, this is your pare
 
 <div class="img"></div>
 <div class="intro">Shrines of characters I really like!</div>
+
+	<div class="tooltip">Hover over me
 
 	<a href="https://kiiropaw.github.io/shrines/">Simon's Cat</a>
 
